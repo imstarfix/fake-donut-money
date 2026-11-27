@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fakemoney",
+  "version": "${version}",
+  "name": "Fake Money Display",
+  "description": "Client-side only: changes the money amount shown on your own scoreboard.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fakemoney.FakeMoneyMod"]
+  },
+  "mixins": ["fakemoney.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
